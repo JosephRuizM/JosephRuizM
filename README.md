@@ -1,17 +1,19 @@
 
 # Hi there! I'm Joseph Ruiz Marenco 👋
 
-### Systems/ AI/ cybersecurity Engineer 
+### Systems / AI / Cybersecurity Engineer
+
 **San José, Costa Rica** | `jogy.ruiz@gmail.com` | [LinkedIn](https://www.linkedin.com/in/joseph-ruiz-marenco/)
 
 ---
 
 ## 🚀 Professional Overview
-I am an **Information Systems Engineering** student at the **National University of Costa Rica (UNA)**, specializing in the intersection of **Cybersecurity (AI security & system security)**, **Cloud Infrastructure (DevOps)**, and **AI Engineering**. 
+
+I am an **Information Systems Engineering** student at the **National University of Costa Rica (UNA)**, specializing in the intersection of **Cybersecurity (AI security & system security)**, **Cloud Infrastructure (DevOps)**, and **AI Engineering**.
 
 My core focus lies in designing robust software architectures, managing cloud infrastructure, creating useful AI solutions, and deploying production-ready Machine Learning pipelines. I bridge the gap between high-performance traditional computer systems and data-driven generative AI applications. Additionally, I secure software applications, perform vulnerability assessments and penetration testing on servers (Red Teaming), and explore the security boundaries of AI models.
 
-**Long-term Goal:** To become a **Quantum Engineer**, specializing in quantum security (such as post-quantum cryptography) and developing quantum Machine Learning (QML) algorithms.
+**Long-term Goal:** To become a **Quantum Engineer**, specializing in quantum security (such as post-quantum cryptography) or  developing quantum Machine Learning (QML) algorithms.
 
 ---
 
@@ -37,7 +39,18 @@ My core focus lies in designing robust software architectures, managing cloud in
 
 ## 📂 Featured Production-Ready Projects
 
-### 🧠 Generative AI & Intelligent Systems
+### 🧠 Generative AI, Intelligent Systems & AI Security
+
+#### 🛡️ FacturaPro CR — Semantic POS & RAG Security Engine
+* **Defense in Depth**: Co-developed a hybrid security architecture (Native C++ Edge Layer + Pinecone Cloud Semantic Layer) acting as a hardened firewall for corporate LLMs against OWASP Top 10 for LLMs.
+* **Perimeter Performance**: Built a heuristic computational shortcut in C++ reducing interception latency to **~2.37 ms**, neutralizing direct prompt injections, homoglyph camouflage, and token-based Denial of Service (DoS) attacks at the local server level (**0 cloud tokens wasted**).
+* **Semantic & Mathematical Isolation**: Orchestrated Pinecone geometric distance filters (`.score < 0.65`) via Python and optimized RAM/CPU overhead by 50% by sharing numpy embedding arrays between C++ and cloud layers.
+* **Repository**: [RAG_rules_of_company](https://github.com)
+
+#### 🧪 Prompt Injection Protection & AI Firewall
+* **AI Red Teaming**: Developed a standalone AI firewall engine leveraging **FastAPI**, **ChromaDB**, and native C++ heuristics compiled via **pybind11** to parse and shred obfuscated semantic text injection variants.
+* **Stress Tested**: Verified application resilience under strict concurrency benchmarks, successfully executing defense pipelines across **10,000 concurrent requests** with a 0% false-positive rate on legitimate business operations.
+* **Repository**: [investigations_security_ia](https://github.com)
 
 #### 🛰️ Semantic POS & RAG Analytics Engine
 * **Architecture & Database**: Designed a next-generation semantic search engine and Retrieval-Augmented Generation (RAG) platform using **PostgreSQL (`pgvector`)** to achieve hybrid relational-vector storage for seamless text-embedding lookups.
@@ -76,19 +89,40 @@ My core focus lies in designing robust software architectures, managing cloud in
 
 ---
 
+## 💼 Professional Experience
+
+#### 💻 Technical Support & Data Management Intern — Sistemas Simple *(Apr 2023 – Dec 2023)*
+* **Database Operations**: Executed advanced SQL queries, schema migrations, and relational data auditing workflows for an enterprise ERP platform.
+* **L2 Technical Support**: Diagnosed infrastructure bottlenecks, troubleshot production server incidents, and assisted in live client deployments.
+
+#### 📈 Founder & Operations Manager — Postres NAO *(Nov 2019 – Present)*
+* **B2B Negotiations**: Established commercial accounts and distribution channels with retail partners and coffee shop networks.
+* **Cost Engineering**: Maintained rigorous supply-chain and cost-optimization metrics, securing historical business profit margins between 50% and 80%.
+
+---
+
+## 🗣️ Languages
+
+* **Spanish** — Native (`Español Nativo`)
+* **English** — Professional Working Proficiency (`C1`)
+* **French** — Intermediate / Independent User (`B1`)
+* **Italian** — Elementary / Beginner (`A1`)
+
+---
+
 ## 🎯 Certifications & Education
 
 * **B.S. Information Systems Engineering** | National University of Costa Rica (UNA) *(Feb 2025 – Nov 2028)*
 * **Google Cloud Professional ML Engineer Path** *(In Progress)*
-* **AWS Certified Cloud Practitioner** *
-* **Microsoft Azure AI Fundamentals (AI-900)** *
+* **AWS Certified Cloud Practitioner**
+* **Microsoft Azure AI Fundamentals (AI-900)**
 * **CompTIA Security+ (SY0-701)** *(In Progress)*
 * **Harvard CS50** – Introduction to Programming with Python
 * **Harvard CS50** – Introduction to Artificial Intelligence with Python
 * **freeCodeCamp** – Machine Learning with Python
 * **DeepLearning.AI** – LangChain for LLM Application Development
 * **DeepLearning.AI** – Retrieval Augmented Generation for Production with LangChain & LlamaIndex
-* **AWS Certified Machine Learning Engineer - Associate (in progress)**
+* **AWS Certified Machine Learning Engineer - Associate (In Progress)**
 * **DeepLearning.AI** – Red Teaming LLM Applications
 * **DeepLearning.AI** – Safe and Reliable AI via Guardrails
 
