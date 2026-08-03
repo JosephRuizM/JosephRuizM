@@ -80,15 +80,15 @@ My core focus lies in designing robust software architectures, managing cloud in
 
 * **B.S. Information Systems Engineering** | National University of Costa Rica (UNA) *(Feb 2025 – Nov 2028)*
 * **Google Cloud Professional ML Engineer Path** *(In Progress)*
-* **AWS Certified Cloud Practitioner** *(In Progress)*
-* **Microsoft Azure AI Fundamentals (AI-900)** *(In Progress)*
+* **AWS Certified Cloud Practitioner** *
+* **Microsoft Azure AI Fundamentals (AI-900)** *
 * **CompTIA Security+ (SY0-701)** *(In Progress)*
 * **Harvard CS50** – Introduction to Programming with Python
 * **Harvard CS50** – Introduction to Artificial Intelligence with Python
 * **freeCodeCamp** – Machine Learning with Python
 * **DeepLearning.AI** – LangChain for LLM Application Development
 * **DeepLearning.AI** – Retrieval Augmented Generation for Production with LangChain & LlamaIndex
-* **AWS Certified Machine Learning Engineer - Associate**
+* **AWS Certified Machine Learning Engineer - Associate (in progress)**
 * **DeepLearning.AI** – Red Teaming LLM Applications
 * **DeepLearning.AI** – Safe and Reliable AI via Guardrails
 
