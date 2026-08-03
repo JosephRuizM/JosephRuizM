@@ -1,7 +1,7 @@
 
 # Hi there! I'm Joseph Ruiz Marenco 👋
 
-### Systems Engineer & AI Backend Architect
+### Systems/ AI/ cybersecurity Engineer 
 **San José, Costa Rica** | `jogy.ruiz@gmail.com` | [LinkedIn](https://www.linkedin.com/in/joseph-ruiz-marenco/)
 
 ---
