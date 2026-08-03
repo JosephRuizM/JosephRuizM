@@ -1,22 +1,31 @@
 
 # Hi there! I'm Joseph Ruiz Marenco 👋
 
-### Systems Engineer & AI Backend Architect  
+### Systems Engineer & AI Backend Architect
 **San José, Costa Rica** | `jogy.ruiz@gmail.com` | [LinkedIn](https://www.linkedin.com/in/joseph-ruiz-marenco/)
 
 ---
 
 ## 🚀 Professional Overview
+I am an **Information Systems Engineering** student at the **National University of Costa Rica (UNA)**, specializing in the intersection of **Cybersecurity (AI security & system security)**, **Cloud Infrastructure (DevOps)**, and **AI Engineering**. 
 
-I am an **Information Systems Engineering** student at the **National University of Costa Rica (UNA)**, specializing in the intersection of **Robust Backend Systems, Cloud Infrastructure (DevOps), and Generative AI Engineering**. 
+My core focus lies in designing robust software architectures, managing cloud infrastructure, creating useful AI solutions, and deploying production-ready Machine Learning pipelines. I bridge the gap between high-performance traditional computer systems and data-driven generative AI applications. Additionally, I secure software applications, perform vulnerability assessments and penetration testing on servers (Red Teaming), and explore the security boundaries of AI models.
 
-My core focus lies in building enterprise-grade software architectures, managing distributed cloud infrastructure, and deploying production-ready Machine Learning pipelines. I bridge the gap between high-performance traditional computer systems and data-driven generative AI applications.
+**Long-term Goal:** To become a **Quantum Engineer**, specializing in quantum security (such as post-quantum cryptography) and developing quantum Machine Learning (QML) algorithms.
 
 ---
 
 ## 🛠️ Technical Stack & Ecosystem
 
-┌─────────────────────────────────────────────────────────────────────────┐│  AI & DATA      ► LangChain | RAG | pgvector | Vertex AI | Gemini 2.0   │├─────────────────────────────────────────────────────────────────────────┤│  BACKEND        ► Python | FastAPI | C++ | MySQL | PostgreSQL           │├─────────────────────────────────────────────────────────────────────────┤│  DEVOP & CLOUD  ► Docker | Docker Compose | Nginx | AWS | GCP | Linux   │└─────────────────────────────────────────────────────────────────────────┘
+```text
+┌─────────────────────────────────────────────────────────────────────────┐
+│ AI & DATA ► LangChain | RAG | pgvector | Vertex AI | Gemini 2.0         │
+├─────────────────────────────────────────────────────────────────────────┤
+│ BACKEND ► Python | FastAPI | C++ | MySQL | PostgreSQL                   │
+├─────────────────────────────────────────────────────────────────────────┤
+│ DEVOP & CLOUD ► Docker | Docker Compose | Nginx | AWS | GCP | Linux     │
+└─────────────────────────────────────────────────────────────────────────┘
+```
 
 | Domain | Technologies |
 | :--- | :--- |
@@ -52,7 +61,7 @@ My core focus lies in building enterprise-grade software architectures, managing
 #### 🛒 Cloud-Native E-commerce & Automated Logistics Architecture
 * **Cloud Infrastructure**: Architected a commercial web ecosystem deployed on **AWS/GCP**, binding **SSL/TLS certificates** at the gateway level to guarantee forced HTTPS routing and optimal SEO pathway indexing.
 * **Transaction Resilience**: Integrated online payment gateways using asynchronous **REST APIs and Webhooks**, preventing data loss during transmission breaks.
-* **Logistics Engine**: Programmed a dynamic backend cost matrix to automate localized shipping calculations across Costa Rica administrative divisions.
+* **Logistics Engine**: Programmed a dynamic backend cost matrix to automate localized shipping calculations across Costa Rica's administrative divisions.
 * **Repository**: [Cloud-Native-E-commerce-Automated-Logistics-Architecture](https://github.com/JosephRuizM/Cloud-Native-E-commerce-Automated-Logistics-Architecture)
 
 #### 🕶️ Spatial Computing & 3D CAD Orchestrator (R&D)
@@ -73,11 +82,21 @@ My core focus lies in building enterprise-grade software architectures, managing
 * **Google Cloud Professional ML Engineer Path** *(In Progress)*
 * **AWS Certified Cloud Practitioner** *(In Progress)*
 * **Microsoft Azure AI Fundamentals (AI-900)** *(In Progress)*
+* **CompTIA Security+ (SY0-701)** *(In Progress)*
+* **Harvard CS50** – Introduction to Programming with Python
+* **Harvard CS50** – Introduction to Artificial Intelligence with Python
+* **freeCodeCamp** – Machine Learning with Python
+* **DeepLearning.AI** – LangChain for LLM Application Development
+* **DeepLearning.AI** – Retrieval Augmented Generation for Production with LangChain & LlamaIndex
+* **AWS Certified Machine Learning Engineer - Associate**
+* **DeepLearning.AI** – Red Teaming LLM Applications
+* **DeepLearning.AI** – Safe and Reliable AI via Guardrails
 
 ---
 
 ## 📇 Connect With Me
 
-* **Email**: jogy.ruiz@gmail.com
-* **LinkedIn**: [://linkedin.com](https://www.://linkedin.com-68153737b/)
-* **Number, whatssapp**: (506)8940-5386
+* **Email**: [jogy.ruiz@gmail.com](mailto:jogy.ruiz@gmail.com)
+* **LinkedIn**: [joseph-ruiz-marenco](https://www.linkedin.com/in/joseph-ruiz-marenco/)
+* **WhatsApp / Phone**: [+506 8940-5386](https://wa.me)
+
