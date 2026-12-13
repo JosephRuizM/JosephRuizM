@@ -43,7 +43,7 @@ My foundation is rooted in **C++** (dynamic memory, pointers, data structures, O
 ##  Education & Languages
 
 * **B.S. in Information Systems Engineering** — *Universidad Nacional (UNA)* *(2025 – 2029)*
-* **Languages:** Spanish *(Native)* · English *(CEFR C1)* · French *(Basic / In Progress)*
+* **Languages:** Spanish *(Native)* · English *(CEFR C1)* · French *(B1)*
 
 ---
 
