@@ -2,7 +2,7 @@
 
 **Information Systems Engineering Student | C++, Python & Deep Learning**
 
-True AI scalability starts at the hardware and memory level—not just at high-level abstractions. My foundation is rooted in **C++** (dynamic memory, pointers, data structures, OOP) and **Python/NumPy**—implementing neural network mechanics, gradient descent, and matrix operations from first principles—while actively expanding my stack toward GPU-accelerated computing with **Python, PyTorch, and CUDA**.
+My foundation is rooted in **C++** (dynamic memory, pointers, data structures, OOP) and **Python/NumPy**—implementing neural network mechanics, gradient descent, and matrix operations from first principles—while actively expanding my stack toward GPU-accelerated computing with **Python, PyTorch, and CUDA**.
 
 ---
 
