@@ -1,4 +1,4 @@
-# Hi, I'm Joseph Ruiz Marenco 👋
+# Hi, I'm Joseph Ruiz Marenco 
 
 **Information Systems Engineering Student | C++, Python & Deep Learning**
 
@@ -6,7 +6,7 @@ True AI scalability starts at the hardware and memory level—not just at high-l
 
 ---
 
-## ⚙️ Tech Stack & Foundations
+##  Tech Stack & Foundations
 
 * **Programming & Systems:** C++ *(Dynamic Memory, Pointers, Data Structures, OOP)*, Python *(NumPy, Pandas, Scripting)*
 * **Deep Learning & GPU Trajectory:** Neural Networks *(from scratch)*, Manual Backpropagation, Gradient Descent, PyTorch, CUDA
@@ -15,7 +15,7 @@ True AI scalability starts at the hardware and memory level—not just at high-l
 
 ---
 
-## 🔬 Engineering & AI Projects
+##  Engineering & AI Projects
 
 ### **Convolutional Neural Network Engine (C++)** *(In Progress)*
 * Developing a custom CNN architecture from scratch in C++ to master memory layout, pointer arithmetic, and zero-copy tensor operations without external framework overhead.
@@ -31,7 +31,7 @@ True AI scalability starts at the hardware and memory level—not just at high-l
 
 ---
 
-## 📈 Experience & Operations
+##  Experience & Operations
 
 * **Founder & Operations Manager** | *Postres Nao* *(Nov 2019 – Present)* — Negotiated B2B supply contracts, built analytical cost/demand models, and sustained 50–80% profit margins.
 * **Operations & POS Systems Supervisor** | *Panadería Tío Marcos* *(Jan 2023 – Dec 2026)* — Managed ERP/POS systems, CABYS fiscal compliance, electronic invoicing pipelines, and digital payment audits.
@@ -40,14 +40,14 @@ True AI scalability starts at the hardware and memory level—not just at high-l
 
 ---
 
-## 🎓 Education & Languages
+##  Education & Languages
 
 * **B.S. in Information Systems Engineering** — *Universidad Nacional (UNA)* *(2025 – 2029)*
 * **Languages:** Spanish *(Native)* · English *(CEFR C1)* · French *(Basic / In Progress)*
 
 ---
 
-## 📇 Connect With Me
+##  Connect With Me
 
 * **Email:** [jogy.ruiz@gmail.com](mailto:jogy.ruiz@gmail.com)
 * **LinkedIn:** [https://linkedin.com](https://linkedin.com)
