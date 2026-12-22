@@ -6,12 +6,14 @@ My foundation is rooted in **C++** (dynamic memory, pointers, data structures, O
 
 ---
 
-##  Tech Stack & Foundations
+## Tech Stack & Foundations
 
-* **Programming & Systems:** C++ *(Dynamic Memory, Pointers, Data Structures, OOP)*, Python *(NumPy, Pandas, Scripting)*
+* **Programming & Systems:** C++ *(Dynamic Memory, Pointers, Data Structures, OOP)*, Python *(NumPy, Pandas, Scikit-Learn, XGBoost)*
+* **Classical Machine Learning:** Supervised & Unsupervised Learning *(Linear/Logistic/Polynomial Regression, Decision Trees, Random Forest, XGBoost, SVM, KNN, K-Means, PCA)*
 * **Deep Learning & GPU Trajectory:** Neural Networks *(from scratch)*, Manual Backpropagation, Gradient Descent, PyTorch, CUDA
-* **Data & Databases:** SQL *(MySQL, HeidiSQL)*, Relational Data Pipelines, ERP Systems
+* **Data & Databases:** SQL *(MySQL, HeidiSQL)*, Relational Data Pipelines, Feature Engineering, ERP Systems
 * **Tools & Environments:** Git, GitHub, Visual Studio Code
+
 
 ---
 
