@@ -19,7 +19,7 @@ My foundation is rooted in **C++** (dynamic memory, pointers, data structures, O
 
 ##  Engineering & AI Projects
 
-### **Convolutional Neural Network Engine (C++)** *(In Progress)*
+### **Convolutional Neural Network Engine (C++)** *(https://github.com/JosephRuizM/Neural_Network_CNN)*
 * Developing a custom CNN architecture from scratch in C++ to master memory layout, pointer arithmetic, and zero-copy tensor operations without external framework overhead.
 
 ### **Neural Networks from Scratch (Python & NumPy)**
