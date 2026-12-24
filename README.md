@@ -19,7 +19,7 @@ My foundation is rooted in **C++** (dynamic memory, pointers, data structures, O
 
 ##  Engineering & AI Projects
 
-### **Convolutional Neural Network Engine (C++)(https://github.com)**
+### **Convolutional Neural Network Engine (C++)**
 * Developing a custom CNN architecture from scratch in C++ to master memory layout, pointer arithmetic, and zero-copy tensor operations without external framework overhead.
 
 ### **Neural Networks from Scratch (Python & NumPy)**
@@ -27,9 +27,6 @@ My foundation is rooted in **C++** (dynamic memory, pointers, data structures, O
 
 ### **[Medical RAG & Clinical Management System (`app_medical_llm`)](https://github.com)**
 * Built a modular Python clinical application connecting **Gemini 2.0** and **LangChain** with a transactional **MySQL** database (`commits` & `rollbacks`) for automated diagnostic reporting.
-
-### **[Multimodal AI Agents (`GCP-VertexAI-Multimodal-Agents`)](https://github.com)**
-* Developed and tested multimodal AI workflows and structured prompt design pipelines on **Google Cloud Vertex AI** using Python and Jupyter Notebooks.
 
 ---
 
