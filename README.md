@@ -19,9 +19,12 @@ My foundation is rooted in **C++** (dynamic memory, pointers, data structures, O
 
 ##  Engineering & AI Projects
 
-### **Convolutional Neural Network Engine (C++)**
-* Developing a custom CNN architecture from scratch in C++ to master memory layout, pointer arithmetic, and zero-copy tensor operations without external framework overhead.
+### **•	Agent Code Generator** **https://github.com/JosephRuizM/Programing_agents **
+* Built an iterative Writer/QA-Judge multi-agent system (Python, Gemini API, Pydantic) to generate, compile (g++), and verify code in isolated environments.
 
+### **•	Agent Code Generator** **https://github.com/JosephRuizM/Office-agent **
+*	Office Agents, Engineered an autonomous research agent with Gemini Tool Calling to dynamically generate formatted Word, Excel, and PowerPoint files.
+  
 ### **Neural Networks from Scratch (Python & NumPy)**
 * Implemented core Deep Learning mechanics from first principles—coding manual forward/backward propagation, gradient descent, activation functions (`ReLU`, `Sigmoid`, `Tanh`), `Dropout` regularization, and foundational `CNN` / `RNN` layers using pure NumPy matrix algebra.
 
