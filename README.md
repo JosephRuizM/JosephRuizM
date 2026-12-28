@@ -28,8 +28,8 @@ My foundation is rooted in **C++** (dynamic memory, pointers, data structures, O
 ### **Neural Networks from Scratch (Python & NumPy)**
 * Implemented core Deep Learning mechanics from first principles—coding manual forward/backward propagation, gradient descent, activation functions (`ReLU`, `Sigmoid`, `Tanh`), `Dropout` regularization, and foundational `CNN` / `RNN` layers using pure NumPy matrix algebra.
 
-### **[Medical RAG & Clinical Management System (`app_medical_llm`)](https://github.com)**
-* Built a modular Python clinical application connecting **Gemini 2.0** and **LangChain** with a transactional **MySQL** database (`commits` & `rollbacks`) for automated diagnostic reporting.
+### **CUDA C++ Matrix Multiplication Engine (Python Bindings)**
+
 
 ---
 
