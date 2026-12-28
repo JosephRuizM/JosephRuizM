@@ -28,7 +28,7 @@ My foundation is rooted in **C++** (dynamic memory, pointers, data structures, O
 ### **Neural Networks from Scratch (Python & NumPy)**
 * Implemented core Deep Learning mechanics from first principles—coding manual forward/backward propagation, gradient descent, activation functions (`ReLU`, `Sigmoid`, `Tanh`), `Dropout` regularization, and foundational `CNN` / `RNN` layers using pure NumPy matrix algebra.
 
-### **CUDA C++ Matrix Multiplication Engine (Python Bindings)**
+### **CUDA C++ Matrix Multiplication Engine (Python Bindings)  https://github.com/JosephRuizM/first_Cudacode/blob/main/README.md**
 *A high-performance matrix multiplication engine built from scratch in CUDA C++ and exposed as a native Python extension module via pybind11.
 
 
